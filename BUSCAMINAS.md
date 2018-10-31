@@ -6,7 +6,7 @@
 
 # Contenidos de la Wiki del buscaminas:
 <ul>
-<li>Manual de usuario.</li>
+<li><a href="https://github.com/axier01/PracticaBuscaminas-BASE18-19/wiki/Manual-de-usuario>Manual de usuario.</a></li>
 <li>Manual de instalacion.</li>
 <li>Mejoras propuestas</li>
 <li>Manual de usuario</li>
